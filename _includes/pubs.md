@@ -10,7 +10,7 @@
       {% if pub.paper %}{{ sep }}<a href="{{ pub.paper }}">paper</a>{% assign sep = " / " %}{% endif %}
       {% if pub.website %}{{ sep }}<a href="{{ pub.website }}">website</a>{% assign sep = " / " %}{% endif %}
       {% if pub.code %}{{ sep }}<a href="{{ pub.code }}">code</a>{% assign sep = " / " %}{% endif %}
-      {% if pub.blog %}{{ sep }}<a href="{{ pub.blog }}">blog</a>{% assign sep = " / " %}{% endif %}
+      {% if pub.blog and pub.venue != "METR" %}{{ sep }}<a href="{{ pub.blog }}">blog</a>{% assign sep = " / " %}{% endif %}
       {% if pub.slides %}{{ sep }}<a href="{{ pub.slides }}">slides</a>{% assign sep = " / " %}{% endif %}
       {% if pub.highlight %}{{ sep }}<a href="{{ pub.highlight_url }}" style="color: #a85a3a;">{{ pub.highlight }}</a>{% endif %}
     </div>

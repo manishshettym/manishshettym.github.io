@@ -1,3 +1,10 @@
+- title: "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure"
+  authors: "Megan Kinniment, Manish Shetty, Brian Goodrich, Matt Putz, Spruce Bondera, Rowan Huang, Nikola Jurkovic, Jonathan Gabor, Oscar Sykes, Rif A. Saurous, Beth Barnes"
+  venue: "METR"
+  website: "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+  blog: "/notes/q4-2026-capability-update/"
+  featured: true
+
 - title: "Expenditure Horizon: Measuring Optimization Ability, with an Application to NanoGPT"
   authors: "Tom Cunningham, Manish Shetty, Vincent Cheng, Nate Rush"
   venue: "METR"
