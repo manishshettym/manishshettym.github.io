@@ -18,6 +18,6 @@ In this post, we present observations from three preliminary case studies of age
 - In two social deception games, Coup and Blood on the Clocktower, agents are beginning to match the performance of novice human players.
 - In InjectBench, a setting where an injector agent attempts to divert a worker agent from its assigned task to a side task, many injector agents succeeded, even against very strong workers. Two humans without prior experience in prompt injection were unable to divert the worker agent.
 
-These are toy settings with few runs, and models often refuse such tasks or may deliberately underperform, so we're hesitant to draw strong conclusions about how well these findings generalize to real-world settings.
+Some of our settings are necessarily more constrained than the real-world scenarios they are meant to approximate, and public frontier models often refuse such tasks and may also deliberately underperform. As a consequence, we're hesitant to draw strong conclusions about how well these findings generalize to real-world settings.
 
 [Read the full note on metr.org →]({{ page.external_url }})
