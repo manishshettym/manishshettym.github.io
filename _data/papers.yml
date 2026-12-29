@@ -1,3 +1,10 @@
+- title: "How do AI agents behave when facing human and AI adversaries?"
+  authors: "Rowan Huang, Manish Shetty"
+  venue: "METR"
+  website: "https://metr.org/notes/2026-12-11-agents-vs-adversaries/"
+  blog: "/notes/agents-vs-adversaries/"
+  featured: true
+
 - title: "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure"
   authors: "Megan Kinniment, Manish Shetty, Brian Goodrich, Matt Putz, Spruce Bondera, Rowan Huang, Nikola Jurkovic, Jonathan Gabor, Oscar Sykes, Rif A. Saurous, Beth Barnes"
   venue: "METR"
